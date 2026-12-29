@@ -1,0 +1,28 @@
+{
+  "name": "modeltunnel",
+  "displayName": "ModelTunnel AI Gateway",
+  "version": "1.0.0",
+  "description": "Native image generation & editing (Seedream 5.0/5.5), video generation (Seedance 2.0, Veo 3.1), and multi-model delegation via ModelTunnel OAuth 2.1 MCP.",
+  "author": {
+    "name": "ModelTunnel",
+    "email": "hi@modeltunnel.ai",
+    "url": "https://modeltunnel.ai"
+  },
+  "homepage": "https://modeltunnel.ai/claude-connector",
+  "repository": "https://github.com/ModelTunnel/modeltunnel-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "oauth",
+    "image-generation",
+    "video-generation",
+    "seedream",
+    "seedance",
+    "veo",
+    "multi-model"
+  ],
+  "documentationUrl": "https://modeltunnel.ai/docs/claude-code",
+  "supportUrl": "mailto:hi@modeltunnel.ai",
+  "privacyPolicyUrl": "https://modeltunnel.ai/privacy",
+  "termsOfServiceUrl": "https://modeltunnel.ai/terms"
+}
